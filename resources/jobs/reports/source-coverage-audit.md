@@ -1,6 +1,6 @@
 # Source Coverage Audit
 
-Generated: 2026-11-29T19:03:57.643Z
+Generated: 2026-11-30T01:23:15.015Z
 
 ## Summary
 

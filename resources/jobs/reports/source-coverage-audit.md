@@ -1,12 +1,12 @@
 # Source Coverage Audit
 
-Generated: 2026-12-08T12:12:38.684Z
+Generated: 2026-12-08T23:35:32.190Z
 
 ## Summary
 
 - Total sources: 197
 - Total prospects: 92
-- Total public organizations: 28
+- Total public organizations: 27
 - Total pending organizations: 123
 
 ## Active Source Coverage
@@ -86,8 +86,8 @@ Generated: 2026-12-08T12:12:38.684Z
 | Greentown Labs | 2 |
 | Bullard Center for Environmental and Climate Justice | 1 |
 | ChargerHelp! | 1 |
-| Climate Action | 1 |
 | Octopus Energy | 1 |
+| People's Action | 1 |
 
 ## Pending Review Coverage
 
@@ -187,7 +187,6 @@ Generated: 2026-12-08T12:12:38.684Z
 | organization | public_jobs | recommended_action |
 | --- | --- | --- |
 | Aristotle | 2 | ready_for_manual_review |
-| Climate Action | 1 | ready_for_manual_review |
 | Fervo Energy | 2 | ready_for_manual_review |
 | Proterra | 1 | ready_for_manual_review |
 | Resource Innovations | 3 | add_to_sources_json |

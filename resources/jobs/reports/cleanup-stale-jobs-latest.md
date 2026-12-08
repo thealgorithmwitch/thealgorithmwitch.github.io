@@ -1,6 +1,6 @@
 # Cleanup Stale Jobs
 
-Generated: 2026-12-08T01:24:36.285Z
+Generated: 2026-12-08T12:09:50.592Z
 Mode: write
 
 Previous public jobs count: 74
@@ -15,8 +15,8 @@ Skipped risky changes: 7
 
 ## Risky Changes Skipped
 - bullard-center-a5352b70efff: redirected_to_board_needs_review
-- Energy & Policy Institute-research-fellow: non_job_page:careers_landing_page
 - Energy & Policy Institute-research-manager: non_job_page:careers_landing_page
+- Energy & Policy Institute-research-fellow: non_job_page:careers_landing_page
 - wide-search-workable-global-advocacy-campaigns-ffcaa0c85f81: non_job_page:search_page
 - Greentown Labs-231249c1-152b-431a-95d7-48924772c67d: redirected_to_board_needs_review
 - Advanced Energy United-2d364aa9-9617-471f-a14a-06472de1a4c1: redirected_to_board_needs_review

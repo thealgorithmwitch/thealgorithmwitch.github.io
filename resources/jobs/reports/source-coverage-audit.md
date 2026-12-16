@@ -1,12 +1,12 @@
 # Source Coverage Audit
 
-Generated: 2026-12-16T11:13:34.052Z
+Generated: 2026-12-16T20:20:24.676Z
 
 ## Summary
 
 - Total sources: 197
 - Total prospects: 92
-- Total public organizations: 27
+- Total public organizations: 26
 - Total pending organizations: 123
 
 ## Active Source Coverage
@@ -86,8 +86,8 @@ Generated: 2026-12-16T11:13:34.052Z
 | Greentown Labs | 2 |
 | Bullard Center for Environmental and Climate Justice | 1 |
 | ChargerHelp! | 1 |
-| Octopus Energy | 1 |
 | People's Action | 1 |
+| Permit Power | 1 |
 
 ## Pending Review Coverage
 
@@ -230,6 +230,7 @@ Generated: 2026-12-16T11:13:34.052Z
 | Octopus Energy | Partnerships Manager | https://jobs.lever.co/octoenergy/9d3dbeed-8fcd-4d92-9658-fae45f0be720 |
 | ChargerHelp! | Reliability Coordinator | https://chargerhelp.recruitee.com/o/reliability-coordinator |
 | HA Sustainable Infrastructure Capital | Senior Analyst / Associate - Risk Management (Financial Modeling) | https://jobs.lever.co/hasi/967bc002-f846-4f16-a7eb-230cd0de39a3 |
+| Octopus Energy | Digital Marketing Manager | https://jobs.lever.co/octoenergy/cc10b161-91e0-4c88-b790-4ba715c72853 |
 | Protect Democracy | Data Scientist | https://protectdemocracy.recruitee.com/o/data-scientist-voteshield |
 | More Perfect Union Action | Campus Video Editor Fellow | https://more-perfect-union-action.rippling-ats.com/job/1021946/campus-video-editor-fellow |
 | More Perfect Union Action | Vertical Video Producer | https://more-perfect-union-action.rippling-ats.com/job/1009756/vertical-video-producer |
@@ -245,7 +246,6 @@ Generated: 2026-12-16T11:13:34.052Z
 | HA Sustainable Infrastructure Capital | Director/ Senior Director | https://jobs.lever.co/hasi/516beaea-73c1-48d7-9596-161cf6633dac |
 | Earthjustice | Enterprise Systems Product Manager | https://earthjustice.org/jobs |
 | Earthjustice | Senior Director, Workplace Experience | https://earthjustice.org/jobs |
-| Earthjustice | Director of Digital Fundraising & Advocacy | https://earthjustice.org/jobs |
 
 ## Duplicate Cleanup
 

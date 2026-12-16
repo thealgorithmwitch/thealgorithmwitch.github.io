@@ -1,17 +1,18 @@
 # Cleanup Stale Jobs
 
-Generated: 2026-12-16T11:10:34.978Z
+Generated: 2026-12-16T20:17:44.283Z
 Mode: write
 
 Previous public jobs count: 73
-Projected public jobs count after cleanup: 73
-Archived stale/dead/duplicate jobs: 0
-Dead links found: 0
+Projected public jobs count after cleanup: 72
+Archived stale/dead/duplicate jobs: 1
+Dead links found: 1
 Duplicate public jobs archived: 0
-Pages cleaned: 0
+Pages cleaned: 1
 Skipped risky changes: 7
 
 ## Archived Jobs
+- Octopus Energy-cc10b161-91e0-4c88-b790-4ba715c72853: Octopus Energy | Digital Marketing Manager | http_404
 
 ## Risky Changes Skipped
 - bullard-center-a5352b70efff: redirected_to_board_needs_review

@@ -1,18 +1,17 @@
 # Cleanup Stale Jobs
 
-Generated: 2026-12-16T20:17:44.283Z
+Generated: 2026-12-17T01:31:33.711Z
 Mode: write
 
-Previous public jobs count: 73
+Previous public jobs count: 72
 Projected public jobs count after cleanup: 72
-Archived stale/dead/duplicate jobs: 1
-Dead links found: 1
+Archived stale/dead/duplicate jobs: 0
+Dead links found: 0
 Duplicate public jobs archived: 0
-Pages cleaned: 1
+Pages cleaned: 0
 Skipped risky changes: 7
 
 ## Archived Jobs
-- Octopus Energy-cc10b161-91e0-4c88-b790-4ba715c72853: Octopus Energy | Digital Marketing Manager | http_404
 
 ## Risky Changes Skipped
 - bullard-center-a5352b70efff: redirected_to_board_needs_review
@@ -20,5 +19,5 @@ Skipped risky changes: 7
 - Energy & Policy Institute-research-fellow: non_job_page:careers_landing_page
 - wide-search-workable-global-advocacy-campaigns-ffcaa0c85f81: non_job_page:search_page
 - Greentown Labs-231249c1-152b-431a-95d7-48924772c67d: redirected_to_board_needs_review
-- Advanced Energy United-2d364aa9-9617-471f-a14a-06472de1a4c1: redirected_to_board_needs_review
 - Advanced Energy United-0ab792b4-1515-49fc-b9c8-27fa3757b1af: redirected_to_board_needs_review
+- Advanced Energy United-2d364aa9-9617-471f-a14a-06472de1a4c1: redirected_to_board_needs_review

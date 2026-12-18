@@ -1,12 +1,12 @@
 # Source Coverage Audit
 
-Generated: 2026-12-17T23:08:35.002Z
+Generated: 2026-12-18T02:22:01.395Z
 
 ## Summary
 
 - Total sources: 197
 - Total prospects: 92
-- Total public organizations: 26
+- Total public organizations: 24
 - Total pending organizations: 123
 
 ## Active Source Coverage
@@ -18,7 +18,7 @@ Generated: 2026-12-17T23:08:35.002Z
 | Active Minds | active-minds |  | low_confidence_experimental | live | 0 | 0 | 0 |
 | ADP Employer ca44b751 | adp-ca44b751 | adp | low_confidence_experimental | stale | 0 | 0 | 0 |
 | ADP Employer cde26da5 | adp-cde26da5 | adp | low_confidence_experimental | stale | 0 | 0 | 0 |
-| Advanced Energy United | advanced-energy-united | rippling | tracked_manual_org | live | 0 | 2 | 4 |
+| Advanced Energy United | advanced-energy-united | rippling | tracked_manual_org | live | 0 | 0 | 4 |
 | AES Corporation | aes | workday | low_confidence_experimental | sync_disabled | 0 | 0 | 0 |
 | AllTrails | alltrails | lever | trusted_nonprofit_pending_review | stale | 0 | 0 | 1 |
 | Amazon Watch | amazon-watch |  | manual_review_community | sync_error | 3 | 0 | 0 |
@@ -77,17 +77,17 @@ Generated: 2026-12-17T23:08:35.002Z
 | Clean Energy Trust | 4 |
 | NextEra Energy | 4 |
 | Resource Innovations | 3 |
-| Advanced Energy United | 2 |
 | Aristotle | 2 |
 | Energy & Policy Institute | 2 |
 | Fervo Energy | 2 |
 | Get Vocal PBC | 2 |
 | Greenlight America | 2 |
-| Greentown Labs | 2 |
 | Bullard Center for Environmental and Climate Justice | 1 |
 | ChargerHelp! | 1 |
 | People's Action | 1 |
 | Permit Power | 1 |
+| Proterra | 1 |
+| Rainforest Action Network | 1 |
 
 ## Pending Review Coverage
 

@@ -1,6 +1,6 @@
 # Source Coverage Audit
 
-Generated: 2026-12-25T15:04:30.443Z
+Generated: 2026-12-25T20:34:56.000Z
 
 ## Summary
 
@@ -18,9 +18,9 @@ Generated: 2026-12-25T15:04:30.443Z
 | Active Minds | active-minds |  | low_confidence_experimental | live | 0 | 0 | 0 |
 | ADP Employer ca44b751 | adp-ca44b751 | adp | low_confidence_experimental | stale | 0 | 0 | 0 |
 | ADP Employer cde26da5 | adp-cde26da5 | adp | low_confidence_experimental | stale | 0 | 0 | 0 |
-| Advanced Energy United | advanced-energy-united | rippling | tracked_manual_org | live | 3 | 0 | 4 |
+| Advanced Energy United | advanced-energy-united | rippling | tracked_manual_org | live | 4 | 0 | 4 |
 | AES Corporation | aes | workday | low_confidence_experimental | sync_disabled | 0 | 0 | 0 |
-| AllTrails | alltrails | lever | trusted_nonprofit_pending_review | stale | 0 | 0 | 2 |
+| AllTrails | alltrails | lever | trusted_nonprofit_pending_review | stale | 0 | 0 | 5 |
 | Amazon Watch | amazon-watch |  | manual_review_community | sync_error | 3 | 0 | 0 |
 | American Bird Conservancy | american-bird-conservancy | paylocity | trusted_nonprofit_pending_review | pending_updated | 14 | 0 | 20 |
 | American Council on Renewable Energy | acore |  | manual_review_community | stale | 0 | 0 | 0 |
@@ -39,7 +39,7 @@ Generated: 2026-12-25T15:04:30.443Z
 | Brightline Defense | brightline-defense |  | manual_review_community |  | 0 | 0 | 0 |
 | Bullard Center for Environmental and Climate Justice | bullard-center |  | manual_review_community | live | 0 | 1 | 0 |
 | California Environmental Justice Alliance | california-environmental-justice-alliance |  | manual_review_community |  | 0 | 0 | 0 |
-| CALSTART | calstart | lever | trusted_nonprofit_pending_review | live | 43 | 0 | 6 |
+| CALSTART | calstart | lever | trusted_nonprofit_pending_review | live | 44 | 0 | 6 |
 | Canadian Solar | canadian-solar | workday | low_confidence_experimental | sync_disabled | 0 | 0 | 0 |
 | Carbon Direct | carbon-direct | greenhouse | trusted_nonprofit_pending_review | live | 0 | 0 | 2 |
 | Carbon180 | carbon180 |  | low_confidence_experimental | live | 0 | 0 | 0 |
@@ -93,7 +93,7 @@ Generated: 2026-12-25T15:04:30.443Z
 
 | organization | pending_jobs |
 | --- | --- |
-| Quince | 148 |
+| Quince | 144 |
 | SEEL | 41 |
 | Octopus Energy | 28 |
 | GBL HR | 23 |
@@ -109,10 +109,10 @@ Generated: 2026-12-25T15:04:30.443Z
 | Results for America | 7 |
 | SWTCH Energy Inc | 7 |
 | CALSTART | 6 |
+| AllTrails | 5 |
 | Get Vocal PBC | 5 |
 | Renew Home | 5 |
 | Advanced Energy United | 4 |
-| Climate Cabinet | 4 |
 
 ## Missing Preferred Orgs
 
@@ -140,12 +140,12 @@ Generated: 2026-12-25T15:04:30.443Z
 
 | organization | source_id | failed_sync_count | source_status | last_checked_at | recommended_action |
 | --- | --- | --- | --- | --- | --- |
-| Advanced Energy United | advanced-energy-united | 3 | live | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
+| Advanced Energy United | advanced-energy-united | 4 | live | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
 | Amazon Watch | amazon-watch | 3 | sync_error | 2026-05-25T03:15:53.497Z | investigate_fetch_failures |
 | American Bird Conservancy | american-bird-conservancy | 14 | pending_updated |  | investigate_fetch_failures |
 | Aspen Institute | aspen-institute | 3 | sync_error | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
 | Boldr | boldr | 6 | sync_error | 2026-05-24T21:27:45.599Z | investigate_fetch_failures |
-| CALSTART | calstart | 43 | live | 2026-05-28T13:45:00.624Z | investigate_fetch_failures |
+| CALSTART | calstart | 44 | live | 2026-05-28T13:45:00.624Z | investigate_fetch_failures |
 | CEEZER | ceezer | 5 | sync_error | 2026-05-24T21:27:45.605Z | investigate_fetch_failures |
 | Citizen's Climate Lobby | citizens-climate-lobby | 3 | sync_error | 2026-05-25T03:15:53.497Z | investigate_fetch_failures |
 | Clean Slate Initiative | clean-slate-initiative | 3 | sync_error | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
@@ -159,19 +159,19 @@ Generated: 2026-12-25T15:04:30.443Z
 | Galvanize Climate Solutions | galvanize-climate | 3 | sync_error | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
 | GoodCitizen | goodcitizen | 3 | sync_error | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
 | Gravity Climate | gravity-climate | 5 | sync_error | 2026-05-24T21:27:45.623Z | investigate_fetch_failures |
-| Greentown Labs | greentown-labs | 6 | fetch_failed |  | investigate_fetch_failures |
+| Greentown Labs | greentown-labs | 7 | fetch_failed |  | investigate_fetch_failures |
 | Indigenous Environmental Network | indigenous-environmental-network | 3 | sync_error | 2026-05-25T03:15:53.497Z | investigate_fetch_failures |
 | Just Solutions Collective | just-solutions-collective | 3 | sync_error | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
 | Lightfield | lightfield | 5 | sync_error | 2026-05-24T21:27:45.625Z | investigate_fetch_failures |
 | MIRI | miri | 5 | sync_error | 2026-05-24T21:27:45.626Z | investigate_fetch_failures |
-| More Perfect Union Action | more-perfect-union-action | 59 | live | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
+| More Perfect Union Action | more-perfect-union-action | 60 | live | 2026-05-25T03:15:53.496Z | investigate_fetch_failures |
 | Oxfam America | oxfam-america | 7 | sync_error | 2026-05-24T21:27:45.627Z | investigate_fetch_failures |
 | Paired Recruiting | paired-recruiting | 6 | sync_error | 2026-05-24T21:27:45.628Z | investigate_fetch_failures |
 | Qcells | qcells | 3 | sync_error | 2026-05-25T03:15:53.497Z | investigate_fetch_failures |
 | RE-volv | re-volv | 3 | sync_error | 2026-05-25T03:15:53.497Z | investigate_fetch_failures |
 | Shadow Light Studios | shadow-light-studios | 6 | sync_error | 2026-05-24T21:27:45.639Z | investigate_fetch_failures |
 | The Climate Group | the-climate-group | 3 | sync_error | 2026-05-25T03:15:53.497Z | investigate_fetch_failures |
-| The Climate Reality Project | climate-reality-project | 78 | fetch_failed |  | investigate_fetch_failures |
+| The Climate Reality Project | climate-reality-project | 79 | fetch_failed |  | investigate_fetch_failures |
 | The RealReal | the-realreal | 5 | sync_error | 2026-05-24T21:27:45.643Z | investigate_fetch_failures |
 | thredUP | thredup | 12 | sync_error | 2026-05-24T21:27:45.644Z | investigate_fetch_failures |
 | Transformations Community | transformations-community | 6 | sync_error | 2026-05-24T21:27:45.645Z | investigate_fetch_failures |
